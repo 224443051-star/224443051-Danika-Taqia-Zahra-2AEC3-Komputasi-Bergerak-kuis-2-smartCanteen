@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Kuis_praktikum2</string>
+    <string-array name="pilih_kelas">
+        <item>2AEC1</item>
+        <item>2AEC12</item>
+        <item>2AEC3</item>
+        <item>2AEC4</item>
+    </string-array>
+
+</resources>
